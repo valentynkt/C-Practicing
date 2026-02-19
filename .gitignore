@@ -1,0 +1,24 @@
+# Build artifacts
+*.o
+*.out
+*.dSYM/
+build/
+compile_commands.json
+
+# Executables (no extension = likely compiled C binary)
+# Add specific names as needed:
+cruncher
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Debug
+*.core
+.cache/clangd/index
+.clangd
