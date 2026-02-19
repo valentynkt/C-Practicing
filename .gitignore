@@ -22,3 +22,4 @@ cruncher
 *.core
 .cache/clangd/index
 .clangd
+number_cruncher
